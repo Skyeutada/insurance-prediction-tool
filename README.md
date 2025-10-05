@@ -92,7 +92,7 @@ Visuals like residual plots confirm model reliability (no biases).
 
 ## How to Run
 
-1. Clone the repo: `git clone https://github.com/Skyeutada/insurance-prediction-tool.git`
+1. Clone the repo: `git clone https://github.com/Skyeutada/Insurance-Prediction-Tool.git`
 2. Install dependencies: `pip install -r requirements.txt` (or see below).
 3. Open `Insurance_Charges_Prediction.ipynb` in Jupyter: `jupyter notebook`.
 4. Run all cells—data loads automatically (provide your CSV if needed).
@@ -120,5 +120,6 @@ Fork, star, or open issues—let's iterate! Questions? Reach me at LinkedIn.
 Inspired by real insurer challenges—data for good, one premium at a time.
 
 ---
+
 
 *Last Updated: October 05, 2025*
